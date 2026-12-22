@@ -62,3 +62,4 @@ Write the hard filters before the first upload. A ignored them for months and ra
 Vespa AI is a product name used here for identification. Candidate data handling and ranking behavior depend on your configuration and applicable hiring regulations; review your own compliance obligations before relying on scores for decisions.
 
 <!-- m:1e59c7c0d6 -->
+
